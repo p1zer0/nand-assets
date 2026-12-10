@@ -1,0 +1,16 @@
+{
+  "name": "NAND",
+  "symbol": "NAND",
+  "description": "NAND ($NAND) — the cyberpunk terminal-cat of m3m3-bot on Solana. Zero memory, infinite vibes. Not financial advice.",
+  "image": "https://raw.githubusercontent.com/p1zer0/nand-assets/main/logo.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/p1zer0/nand-assets/main/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "creators": []
+}
